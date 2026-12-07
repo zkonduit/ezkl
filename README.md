@@ -9,6 +9,8 @@ EZKL
 	<br>
 </h1>
 
+Important notice: In light of the [deprecation of BN254](https://blog.ethereum.org/2026/12/06/bn254-security-warning), we are deprecating the public version of ezkl contained in this repo. Do not use it for any security-critical applications. Get in touch at help@ezkl.xyz if you need more information about options. 
+
 > Easy Zero-Knowledge Inference
 
 [![Test](https://github.com/zkonduit/ezkl/workflows/Rust/badge.svg)](https://github.com/zkonduit/ezkl/actions?query=workflow%3ARust)
